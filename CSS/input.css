@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-lato: "Lato", sans-serif;
+  --font-josefin: "Josefin Sans", sans-serif;
+  --color-main-purple: #7E33E0;
+  --color-main-text: #0D0E43;
+  --color-head-text: #151875;
+  --color-sub-purple: #F2F0FF;
+  --color-gray-subtle: #E7E6EF;
+  --color-sub-text: #8A8FB9;
+  --color-shade-purple: #EEEFFB;
+  --color-copyright-purple: #E7E4F8;
+
+  --color-bgFeature-img-gray: #F6F7FB;
+  --color-bgFeature-img-hover: #F7F7F7;
+  --color-bgFeature-text-hover: #2F1AC4;
+
+  --color-pink : #F701A8;
+  --color-cyan : #05E6B7;
+  --color-green : #08D15F;
+  --color-blue : #1389FF;
+  --color-gray : #ACABC3;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    @apply text-sm font-lato text-main-text
+  }
+  button {
+    @apply font-josefin cursor-pointer
+  }
+}
+
+@layer utilities {
+  .small-icon {
+    @apply w-5 h-5 box-content
+  }
+
+  .feature-name {
+    @apply text-2xl md:text-3xl font-bold font-josefin text-center text-head-text
+  }
+
+  .smooth-transition {
+    @apply transition-all ease-in duration-200
+  }
+}
+
